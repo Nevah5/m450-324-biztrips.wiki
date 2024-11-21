@@ -7,7 +7,8 @@
 **Unit Testing**: Jest  
 **Component Testing**: Cypress  
 **E2E Testing**: Cypress
-## Infrastruktur
+
+# Infrastruktur
 JSON-Server -> backend
 React App -> frontend
 Die Applikation wird auf Netlify deployed. Die Pipeline wird mit Github Actions realisiert. Das Artefakt des buildes wird auf der Github Registry hinterlegt. Die Tests werden automatisiert auf der Pipeline ausgeführt, sobald der Build Prozess getriggert wird.
