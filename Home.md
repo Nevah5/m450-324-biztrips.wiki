@@ -4,4 +4,4 @@ Für eine Beschreibung des Projektes, siehe im [README.md](https://github.com/Ne
 
 # Inhaltsverzeichnis Wiki
 
-- [Testkonzept](/Nevah5/m450-324-biztrips/wiki/M440%E2%80%90Biztrips-Dokumentation)
+- [Testkonzept](/Nevah5/m450-324-biztrips/wiki/Testkonzept)
