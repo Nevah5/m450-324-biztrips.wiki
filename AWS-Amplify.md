@@ -26,7 +26,27 @@ Ein Build mit AWS Aplify dauert ungefähr 2 Minuten. So können wir monatlich bi
 # Technische Umsetzung
 
 > [!NOTE]
-> In Arbeit!
+> Dieser Abschnitt ist noch in Arbeit!
 
-`npm create amplify@latest`
+## Voraussetzungen
+
+Bevor wir mit der richtigen, technischen Umsetzung beginnen konnten, mussten wir erst den Subfolder `amplify/` im Projekt erstellen. Dazu gibt es ein package, welches dies automatisch erstellt und gleichzeitig alle benötigten dependencies installiert: `npm create amplify@latest`
+
+Beispiel Output:
+
+```
+Installing devDependencies:
+ - @aws-amplify/backend
+ - @aws-amplify/backend-cli
+ - aws-cdk@^2
+ - aws-cdk-lib@^2
+ - constructs@^10.0.0
+ - typescript@^5.0.0
+ - tsx
+ - esbuild
+
+Installing dependencies:
+ - aws-amplify
+...
+```
 
