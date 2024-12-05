@@ -9,9 +9,11 @@ Die Kosten von AWS Amplify für ein sehr kleines Projekt, sind sehr minimal. Auf
 | Number of build minutes | 20 | per Month | 0.01 USD | 0.20 USD |
 | Data stored per month | 5 | GB | 0.023 USD | 0.12 USD |
 | Data served per month | 1 | GB | 0.15 USD | 0.15 USD |
-| Number of SSR requests | 0 | - | - | 0 USD |
-| Duration of each request (in ms) | 0 | - | - | 0 USD |
+| Number of SSR requests | 0 | | | 0 USD |
+| Duration of each request | 500 | in ms | | 0 USD |
 | **TOTAL** | | | | **0.47 USD** |
+
+Ein Build mit AWS Aplify dauert ungefähr 2 Minuten. So können wir monatlich bis zu 10 Mal deployen um unsere Schätzung zu erreichen. Bei der Speicherung und "Lieferung" der Daten haben wir es grob versucht einzuschätzen. Und da unsere React Applikation ohne SSR ([Server Side Rendering](https://en.wikipedia.org/wiki/Server-side_scripting)) agiert, brauchen wir keine Kosten einzuberechnen, wie auch die Zeit der requests, da diese SSR abhängig sind.
 
 # Funktionalität AWS Amplify
 
