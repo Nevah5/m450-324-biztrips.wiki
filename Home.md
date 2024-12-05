@@ -5,3 +5,4 @@ Für eine Beschreibung des Projektes, siehe im [README.md](https://github.com/Ne
 # Inhaltsverzeichnis Wiki
 
 - [Testkonzept](/Nevah5/m450-324-biztrips/wiki/Testkonzept)
+- [AWS Amplify](/Nevah5/m450-324-biztrips/wiki/AWS-Amplify)
