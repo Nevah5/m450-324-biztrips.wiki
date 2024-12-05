@@ -11,7 +11,7 @@ Die Kosten von AWS Amplify für ein sehr kleines Projekt, sind sehr minimal. Auf
 | Data served per month | 1 | GB | 0.15 USD | 0.15 USD |
 | Number of SSR requests | 0 | - | - | 0 USD |
 | Duration of each request (in ms) | 0 | - | - | 0 USD |
-| **TOTAL** | | | | 0.47 USD |
+| **TOTAL** | | | | **0.47 USD** |
 
 # Funktionalität AWS Amplify
 
