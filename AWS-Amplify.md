@@ -1,6 +1,12 @@
-Das deployment dieses Projektes wurde mit AWS Amplify umgesetzt.
+Das Deployment dieses Projektes wurde mit AWS Amplify umgesetzt.
 
 # Idee
+
+[AWS Amplify](https://aws.amazon.com/amplify/) ist eine umfassende Full-Stack-Lösung zur Bereitstellung von Anwendungen. Es ermöglicht eine einfache und automatische Erstellung und Bereitstellung von Anwendungen, einschließlich Backend-Diensten. Darüber hinaus bietet AWS Amplify Funktionen wie `Monitoring`, `Access Control`, `Secrets`, `Functions` und mehr.
+
+![4_Commit-collaborate-ship_2x (1) 4c0f8726ca3461e51634ac84f6ab7425b13df4be](https://github.com/user-attachments/assets/6723ce85-9bd0-43f9-a9df-a0a96855dab3)
+
+Anstatt nochmals ein Dockerfile zu builden, dieses in eine Registry zu pushen und danach davon mit einem (bspw.) ECS zu deployen, wurde uns vorgeschlagen [Netlify](https://www.netlify.com/) zu verwenden. Wir alle kannten dieses Tool jedoch bereits und haben uns entschieden was neues auszuprobieren.
 
 # Schätzung der Kosten
 
@@ -19,9 +25,8 @@ Ein Build mit AWS Aplify dauert ungefähr 2 Minuten. So können wir monatlich bi
 
 # Technische Umsetzung
 
-- Übernimmt CD
-- Mit GitHub Account Authorisiert
-- Erkennt neue Commits -> Triggered CD
-- Backend mit Functions
+> [!NOTE]
+> In Arbeit!
 
+`npm create amplify@latest`
 
