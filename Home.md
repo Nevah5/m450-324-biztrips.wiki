@@ -1,3 +1,7 @@
-# Inhaltsverzeichnis
+Wilkommen im M450 & 324 BizTrips Wiki!
+
+Für eine Beschreibung des Projektes, siehe im [README.md](https://github.com/Nevah5/m450-324-biztrips/blob/main/README.md).
+
+# Inhaltsverzeichnis Wiki
 
 - [Testkonzept](/Nevah5/m450-324-biztrips/wiki/M440%E2%80%90Biztrips-Dokumentation)
