@@ -1,0 +1,1 @@
+Das deployment dieses Projektes wurde mit AWS Amplify umgesetzt.
