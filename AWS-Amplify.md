@@ -1,6 +1,6 @@
 Das deployment dieses Projektes wurde mit AWS Amplify umgesetzt.
 
-# Kosten
+# Schätzung der Kosten
 
 Die Kosten von AWS Amplify für ein sehr kleines Projekt, sind sehr minimal. Auf dem [AWS Calculator für den AWS Amplify Service](https://calculator.aws/#/createCalculator/Amplify) kann man die Parameter des Servers eingeben, um eine Schätzung zu erhalten. Für unsere Schätzung haben wir folgende Parameter verwendet:
 
