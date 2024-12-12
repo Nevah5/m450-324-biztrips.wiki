@@ -1,7 +1,7 @@
 # Rollen und Verantwortlichkeiten
-**@GiulanoGia** - Developer | End-to-End Tests & Component Tests
-**@007anthony** - Developer | Unit 
-**@Nevah05** - Owner | CI/CD Pipelines
+**@GiulanoGia** - Developer | End-to-End Tests & Component Tests  
+**@007anthony** - Developer | Unit  
+**@Nevah05** - Owner | CI/CD Pipelines  
 
 # Testumgebung
 - **Unit Testing**: Jest  
