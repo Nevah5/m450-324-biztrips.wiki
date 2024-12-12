@@ -50,14 +50,14 @@ Die Applikation wird auf Netlify deployed. Die Pipeline wird mit Github Actions 
 | 6      |  Ich als Benutzer kann jeden Business Trip nur einmal in die Wishlist packen.        |  passed  :white_check_mark:                  |  12.12.2024     | @GiulianoGia       |
 
 ## Unit Tests 
-| TestID | Testfall | Status (Ergebnis) | Datum | Tester |
-|--------|----------|-------------------|-------|--------|
-| 1      |          |                   |       |        |
-| 2      |          |                   |       |        |
-| 3      |          |                   |       |        |
-| 4      |          |                   |       |        |
-| 5      |          |                   |       |        |
-| 6      |          |                   |       |        |
+| TestID | Testfall                                                                 | Status (Ergebnis) | Datum      | Tester      |
+|--------|--------------------------------------------------------------------------|-------------------|------------|-------------|
+| 1      | Ich als Benutzer kann alle Business Trips sehen                          | passed ✅         | 12.12.2024 | @007anthony |
+| 2      | Ich als Benutzer kann die Liste mit Business Trips nach Monat filtern    | passed ✅         | 12.12.2024 | @007anthony |
+| 3      | Ich als Benutzer kann einen Business Trip zu meiner Wishlist hinzufügen. | passed ✅         | 12.12.2024 | @007anthony |
+| 4      | Ich als Benutzer kann einen Business Trip aus meiner Wishlist entfernen  | passed ✅         | 12.12.2024 | @007anthony |
+| 5      | Ich als Benutzer kann alle Business Trips aus meiner Wishlist entfernen. | passed ✅         | 12.12.2024 | @007anthony |
+| 6      | Es ist bereits ein Business Trip hinzugefügt worden.                     | passed ✅         | 12.12.2024 | @007anthony |
 
 ## Component Tests
 | TestID | Testfall | Status (Ergebnis) | Datum | Tester |
