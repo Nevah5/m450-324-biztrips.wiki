@@ -1,11 +1,11 @@
 # Rollen und Verantwortlichkeiten
-**@GiulanoGia** - Developer | End-to-End Tests
-**@007anthony** - Developer | Unit/Component Tests
+**@GiulanoGia** - Developer | End-to-End Tests  
+**@007anthony** - Developer | Unit/Component Tests  
 **@Nevah05** - Owner | CI/CD Pipelines
 
 # Testumgebung
-**Unit Testing**: Jest
-**Component Testing**: Cypress
+**Unit Testing**: Jest  
+**Component Testing**: Cypress  
 **E2E Testing**: Cypress
 
 # Infrastruktur
@@ -14,8 +14,7 @@ React App -> frontend
 Die Applikation wird auf Netlify deployed. Die Pipeline wird mit Github Actions realisiert. Das Artefakt des buildes wird auf der Github Registry hinterlegt. Die Tests werden automatisiert auf der Pipeline ausgeführt, sobald der Build Prozess getriggert wird.
 
 # Test Cases
-| TestID | User Story                                                                   | Erwartetes Ergebnis
-                    |
+| TestID | User Story                                                                   | Erwartetes Ergebnis                               |
 |--------|------------------------------------------------------------------------------|---------------------------------------------------|
 | 1      | Ich als Benutzer kann alle Business Trips sehen                              | Es werden mir alle 3 Business Trips angezeigt     |
 | 2      | Ich als Benutzer kann die Liste mit Business Trips nach Monat filtern        | Im Februar werden alle 2 Business Trips angezeigt |
