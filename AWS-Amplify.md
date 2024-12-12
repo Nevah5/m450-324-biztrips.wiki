@@ -9,6 +9,12 @@
 
 Anstatt nochmals ein Dockerfile zu builden, dieses in eine Registry zu pushen und danach davon mit einem (bspw.) ECS zu deployen, wurde uns vorgeschlagen [Netlify](https://www.netlify.com/) zu verwenden. Wir alle kannten dieses Tool jedoch bereits und haben uns entschieden was neues auszuprobieren.
 
+# AWS Amplify Architektur
+
+![image](https://github.com/user-attachments/assets/e69c34e6-d83b-4360-9cd0-ccd3c0e86e56)
+
+AWS Amplify verwendet im Hintergrund verschiedene Services.
+
 # Schätzung der Kosten
 
 Die Kosten von AWS Amplify für ein sehr kleines Projekt, sind sehr minimal. Auf dem [AWS Calculator für den AWS Amplify Service](https://calculator.aws/#/createCalculator/Amplify) kann man die Parameter des Servers eingeben, um eine Schätzung zu erhalten. Für unsere Schätzung haben wir folgende Parameter verwendet:
