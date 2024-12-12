@@ -5,13 +5,13 @@
 
 [AWS Amplify](https://aws.amazon.com/amplify/) ist eine umfassende Full-Stack-Lösung zur Bereitstellung von Anwendungen. Es ermöglicht eine einfache und automatische Erstellung und Bereitstellung von Anwendungen, einschliesslich Backend-Diensten. Darüber hinaus bietet AWS Amplify Funktionen wie `Monitoring`, `Access Control`, `Secrets`, `Functions` und mehr.
 
-![4_Commit-collaborate-ship_2x (1) 4c0f8726ca3461e51634ac84f6ab7425b13df4be](https://github.com/user-attachments/assets/6723ce85-9bd0-43f9-a9df-a0a96855dab3)
+![4_Commit-collaborate-ship_2x (1) 4c0f8726ca3461e51634ac84f6ab7425b13df4be](https://github.com/user-attachments/assets/6723ce85-9bd0-43f9-a9df-a0a96855dab3) Quelle Bild: AWS
 
 Anstatt nochmals ein Dockerfile zu builden, dieses in eine Registry zu pushen und danach davon mit einem (bspw.) ECS zu deployen, wurde uns vorgeschlagen [Netlify](https://www.netlify.com/) zu verwenden. Wir alle kannten dieses Tool jedoch bereits und haben uns entschieden was neues auszuprobieren.
 
 # AWS Amplify Architektur
 
-![image](https://github.com/user-attachments/assets/e69c34e6-d83b-4360-9cd0-ccd3c0e86e56)
+![image](https://github.com/user-attachments/assets/e69c34e6-d83b-4360-9cd0-ccd3c0e86e56) Quelle Bild: https://www.beabetterdev.com/2021/09/22/what-is-aws-amplify/
 
 AWS Amplify verwendet im Hintergrund verschiedene Services.
 
