@@ -1,4 +1,5 @@
-Das Deployment dieses Projektes wurde mit AWS Amplify umgesetzt.
+> [!NOTE]
+> Das Deployment dieses Projektes wurde mit AWS Amplify umgesetzt. Es übernimmt das automatisierte builden und deployen des Projektes. Die Test müssen jedoch weiterhin als Pipeline laufen.
 
 # Idee
 
@@ -24,9 +25,6 @@ Die Kosten von AWS Amplify für ein sehr kleines Projekt, sind sehr minimal. Auf
 Ein Build mit AWS Aplify dauert ungefähr 2 Minuten. So können wir monatlich bis zu 10 Mal deployen um unsere Schätzung zu erreichen. Bei der Speicherung und "Lieferung" der Daten haben wir es grob versucht einzuschätzen. Und da unsere React Applikation ohne SSR ([Server Side Rendering](https://en.wikipedia.org/wiki/Server-side_scripting)) agiert, brauchen wir keine Kosten einzuberechnen, wie auch die Zeit der requests, da diese SSR abhängig sind.
 
 # Technische Umsetzung
-
-> [!NOTE]
-> Dieser Abschnitt ist noch in Arbeit!
 
 ## Voraussetzungen
 
