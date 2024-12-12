@@ -62,12 +62,12 @@ Die Applikation wird auf Netlify deployed. Die Pipeline wird mit Github Actions 
 ## Component Tests
 | TestID | Testfall | Status (Ergebnis) | Datum | Tester |
 |--------|----------|-------------------|-------|--------|
-| 1      |          |                   |       |        |
-| 2      |          |                   |       |        |
-| 3      |          |                   |       |        |
-| 4      |          |                   |       |        |
-| 5      |          |                   |       |        |
-| 6      |          |                   |       |        |
+| 1      | Ich als Benutzer kann alle Business Trips sehen                          | passed ✅         | 12.12.2024 | @GiulianoGia |
+| 2      | Ich als Benutzer kann die Liste mit Business Trips nach Monat filtern    | passed ✅         | 12.12.2024 | @GiulianoGia |
+| 3      | Ich als Benutzer kann einen Business Trip zu meiner Wishlist hinzufügen. | passed ✅         | 12.12.2024 | @GiulianoGia |
+| 4      | Ich als Benutzer kann einen Business Trip aus meiner Wishlist entfernen  | passed ✅         | 12.12.2024 | @GiulianoGia |
+| 5      | Ich als Benutzer kann alle Business Trips aus meiner Wishlist entfernen. | passed ✅         | 12.12.2024 | @GiulianoGia |
+| 6      | Es ist bereits ein Business Trip hinzugefügt worden.                     | passed ✅         | 12.12.2024 | @GiulianoGia |
 
 
 # Testabdeckung 
