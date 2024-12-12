@@ -23,4 +23,72 @@ Die Applikation wird auf Netlify deployed. Die Pipeline wird mit Github Actions 
 | 5      | Ich als Benutzer kann alle Business Trips aus meiner Wishlist entfernen.     | Wenn der "empty wishlist"-Button gedrückt wird, dann werden alle Business Trips aus der Wishlist entfernt. |
 | 6      | Ich als Benutzer kann jeden Business Trip nur einmal in die Wishlist packen. | Wenn ein Business Trip bereits auf der Wishlist enthalten ist, dann wird bei erneutem drücken des "Add to Wishlist"-Buttons eine Fehlermeldung angezeigt. |
 
-# Fehlerbehandlung
+# Testfälle 
+## Testfälle für E2E Tests
+| TestID | Vorbedingungen | Eingaben | erwartetes Ergebnis | Nachbedingungen |
+|--------|----------------|----------|---------------------|-----------------|
+| 1      |                |          |                     |                 |
+| 2      |                |          |                     |                 |
+| 3      |                |          |                     |                 |
+| 4      |                |          |                     |                 |
+| 5      |                |          |                     |                 |
+| 6      |                |          |                     |                 |
+
+## Testfälle für Unit Tests
+| TestID | Vorbedingungen | Eingaben | erwartetes Ergebnis | Nachbedingungen |
+|--------|----------------|----------|---------------------|-----------------|
+| 1      |                |          |                     |                 |
+| 2      |                |          |                     |                 |
+| 3      |                |          |                     |                 |
+| 4      |                |          |                     |                 |
+| 5      |                |          |                     |                 |
+| 6      |                |          |                     |                 |
+
+
+## Testfälle für Component Tests
+| TestID | Vorbedingungen | Eingaben | erwartetes Ergebnis | Nachbedingungen |
+|--------|----------------|----------|---------------------|-----------------|
+| 1      |                |          |                     |                 |
+| 2      |                |          |                     |                 |
+| 3      |                |          |                     |                 |
+| 4      |                |          |                     |                 |
+| 5      |                |          |                     |                 |
+| 6      |                |          |                     |                 |
+
+
+# Testprotokoll
+## E2E Tests 
+| TestID | Testfall | Status (Ergebnis) | Datum | Tester |
+|--------|----------|-------------------|-------|--------|
+| 1      |          |                   |       |        |
+| 2      |          |                   |       |        |
+| 3      |          |                   |       |        |
+| 4      |          |                   |       |        |
+| 5      |          |                   |       |        |
+| 6      |          |                   |       |        |
+
+## Unit Tests 
+| TestID | Testfall | Status (Ergebnis) | Datum | Tester |
+|--------|----------|-------------------|-------|--------|
+| 1      |          |                   |       |        |
+| 2      |          |                   |       |        |
+| 3      |          |                   |       |        |
+| 4      |          |                   |       |        |
+| 5      |          |                   |       |        |
+| 6      |          |                   |       |        |
+
+## Component Tests
+| TestID | Testfall | Status (Ergebnis) | Datum | Tester |
+|--------|----------|-------------------|-------|--------|
+| 1      |          |                   |       |        |
+| 2      |          |                   |       |        |
+| 3      |          |                   |       |        |
+| 4      |          |                   |       |        |
+| 5      |          |                   |       |        |
+| 6      |          |                   |       |        |
+
+
+# Testabdeckung 
+Wir haben uns entschieden, dass wir 100% Testabdeckung auf unsere User Stories erreichen wollen. Dafür haben wir drei verschiedene Testarten definiert. 
+
+
