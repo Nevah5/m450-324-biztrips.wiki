@@ -2,7 +2,7 @@ Das Deployment dieses Projektes wurde mit AWS Amplify umgesetzt.
 
 # Idee
 
-[AWS Amplify](https://aws.amazon.com/amplify/) ist eine umfassende Full-Stack-Lösung zur Bereitstellung von Anwendungen. Es ermöglicht eine einfache und automatische Erstellung und Bereitstellung von Anwendungen, einschließlich Backend-Diensten. Darüber hinaus bietet AWS Amplify Funktionen wie `Monitoring`, `Access Control`, `Secrets`, `Functions` und mehr.
+[AWS Amplify](https://aws.amazon.com/amplify/) ist eine umfassende Full-Stack-Lösung zur Bereitstellung von Anwendungen. Es ermöglicht eine einfache und automatische Erstellung und Bereitstellung von Anwendungen, einschliesslich Backend-Diensten. Darüber hinaus bietet AWS Amplify Funktionen wie `Monitoring`, `Access Control`, `Secrets`, `Functions` und mehr.
 
 ![4_Commit-collaborate-ship_2x (1) 4c0f8726ca3461e51634ac84f6ab7425b13df4be](https://github.com/user-attachments/assets/6723ce85-9bd0-43f9-a9df-a0a96855dab3)
 
@@ -50,3 +50,128 @@ Installing dependencies:
 ...
 ```
 
+Wärend des Entwickeln und lesen der Dokumentation, haben wir jedoch auch herausgefunden, dass die Dependencies für ein Amplify Gen 2 Projekt mit dem folgenden Befehl erstellt werden können (typescript ist optional):
+
+```
+npm add --save-dev @aws-amplify/backend@latest @aws-amplify/backend-cli@latest typescript
+```
+
+Bei der manuellen Installation, muss man jedoch beachten, dass man die Dateien dann manuell erstellen muss:
+
+```
+├── amplify/
+│   ├── auth/
+│   │   └── resource.ts
+│   ├── data/
+│   │   └── resource.ts
+│   ├── backend.ts
+│   ├── tsconfig.json
+│   └── package.json
+├── node_modules/
+├── .gitignore
+├── package-lock.json
+├── package.json
+└── tsconfig.json
+```
+
+## Entwicklung der AWS Amplify Function
+
+Um die Daten zu serven, haben wir versucht eine Function zu erstellen, die über einen Endpoint die `db.json` Datei ausliest und served. Da AWS Amplify im Hintergrund für das Hosting andere Services verwendet und die Functions auf AWS Lambdas basieren, bräuchte man einen Lambda Layer um Files zu lesen. Dies war uns zu mühsam, da die Dokumentation erwähnte, dass man diesen Layer manuell erstellen muss.
+
+Um es einfach zu halten, haben wir uns dann entschieden die Datenbank in der Function zu hardcoden.
+
+### Function Resource
+
+Um eine Function zu erstellen benötigt es ein `resource.ts` file im `amplify/functions/<function-name>/` Ordner. Diese beinhaltet die definition und die Referenz zum Handler.
+
+```js
+import { defineFunction } from "@aws-amplify/backend";
+
+export const exampleFunction = defineFunction({
+  name: "exampleFunction",
+  entry: "./handler.ts",
+});
+```
+
+### Function Handler
+
+Der Handler führt die Logik der Function aus. Dieser befindet sich ideal im gleichen folder wie `resource.ts`, also `handler.ts`.
+
+```js
+import type { APIGatewayProxyResult, APIGatewayProxyEvent } from "aws-lambda";
+
+export const handler = async (
+  event: APIGatewayProxyEvent
+): Promise<APIGatewayProxyResult> => {
+  try {
+    return {
+      statusCode: 200,
+      body: JSON.stringify({message: "Success!"})
+    };
+  } catch (err) {
+    console.log(err);
+    return {
+      statusCode: 500,
+      body: JSON.stringify({
+        message: `Error ocurred: {err}`
+      }),
+    };
+  }
+};
+```
+
+### Function Resource Endpoint
+
+AWS Amplify benötigt ein Hauptfile `amplify/backend.ts`. Dort werden alle Resourcen (Functions, Data, Authentications, etc.) angegeben.
+
+```js
+import { defineBackend } from "@aws-amplify/backend";
+import { tripsFunction } from "./functions/trips-function/resource";
+
+const backend = defineBackend({
+  tripsFunction,
+});
+```
+
+Um die Lambda Funktion zu exposen, brauchte es jedoch noch ein API Gateway. (In der gleichen Datei definiert)
+
+```js
+import { Cors, LambdaIntegration, RestApi } from "aws-cdk-lib/aws-apigateway";
+import { Stack } from "aws-cdk-lib";
+
+const apiStack = backend.createStack("api-stack");
+const restApi = new RestApi(apiStack, "RestApi", {
+  restApiName: "myRestApi",
+  deploy: true,
+  defaultCorsPreflightOptions: {
+    allowOrigins: Cors.ALL_ORIGINS,
+    allowMethods: Cors.ALL_METHODS,
+    allowHeaders: Cors.DEFAULT_HEADERS,
+  },
+});
+
+// Add trips resource
+const tripsLambdaIntegration = new LambdaIntegration(
+  backend.tripsFunction.resources.lambda
+);
+const tripsPath = restApi.root.addResource("trips");
+tripsPath.addMethod("GET", tripsLambdaIntegration);
+
+backend.addOutput({
+  custom: {
+    API: {
+      [restApi.restApiName]: {
+        endpoint: restApi.url,
+        region: Stack.of(restApi).region,
+        apiName: restApi.restApiName,
+      },
+    },
+  },
+});
+```
+
+## Probleme mit AWS Academy
+
+### Ungenügend Berechtigungen mit der Lab Role
+
+Leider fehlt meinem Account Berechtigung, die Function mit AWS Amplify zu deployen und wir konnte nur das Frontend zum laufen bringen. Es hat jedoch mit unseren privaten Konten funktioniert.
