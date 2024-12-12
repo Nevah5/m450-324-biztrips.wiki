@@ -1,1 +1,1 @@
-[![Testing](https://github.com/Nevah5/m450-324-biztrips/actions/workflows/test.yaml/badge.svg?event=status)](https://github.com/Nevah5/m450-324-biztrips/actions/workflows/test.yaml)
+[![Testing Build](https://github.com/Nevah5/m450-324-biztrips/actions/workflows/test.yaml/badge.svg?event=status)](https://github.com/Nevah5/m450-324-biztrips/actions/workflows/test.yaml)
