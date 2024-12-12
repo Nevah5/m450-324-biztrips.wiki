@@ -1,12 +1,17 @@
 # Rollen und Verantwortlichkeiten
-**@GiulanoGia** - Developer | End-to-End Tests  
-**@007anthony** - Developer | Unit/Component Tests  
+**@GiulanoGia** - Developer | End-to-End Tests & Component Tests
+**@007anthony** - Developer | Unit 
 **@Nevah05** - Owner | CI/CD Pipelines
 
 # Testumgebung
-**Unit Testing**: Jest  
-**Component Testing**: Cypress  
-**E2E Testing**: Cypress
+- **Unit Testing**: Jest  
+- **Component Testing**: Cypress  
+- **E2E Testing**: Cypress
+
+# Ziele der Tests
+- **Unit Tests**: Testen der einzelnen Funktionen und Methoden
+- **Component Tests**: Testen der Komponenten und deren Interaktionen 
+- **E2E Tests**: Testen der Applikation von Anfang bis Ende
 
 # Infrastruktur
 JSON-Server -> backend
@@ -23,49 +28,26 @@ Die Applikation wird auf Netlify deployed. Die Pipeline wird mit Github Actions 
 | 5      | Ich als Benutzer kann alle Business Trips aus meiner Wishlist entfernen.     | Wenn der "empty wishlist"-Button gedrückt wird, dann werden alle Business Trips aus der Wishlist entfernt. |
 | 6      | Ich als Benutzer kann jeden Business Trip nur einmal in die Wishlist packen. | Wenn ein Business Trip bereits auf der Wishlist enthalten ist, dann wird bei erneutem drücken des "Add to Wishlist"-Buttons eine Fehlermeldung angezeigt. |
 
-# Testfälle 
-## Testfälle für E2E Tests
+# Testfälle (für E2E Tests)
 | TestID | Vorbedingungen | Eingaben | erwartetes Ergebnis | Nachbedingungen |
 |--------|----------------|----------|---------------------|-----------------|
-| 1      |                |          |                     |                 |
-| 2      |                |          |                     |                 |
-| 3      |                |          |                     |                 |
-| 4      |                |          |                     |                 |
-| 5      |                |          |                     |                 |
-| 6      |                |          |                     |                 |
-
-## Testfälle für Unit Tests
-| TestID | Vorbedingungen | Eingaben | erwartetes Ergebnis | Nachbedingungen |
-|--------|----------------|----------|---------------------|-----------------|
-| 1      |                |          |                     |                 |
-| 2      |                |          |                     |                 |
-| 3      |                |          |                     |                 |
-| 4      |                |          |                     |                 |
-| 5      |                |          |                     |                 |
-| 6      |                |          |                     |                 |
-
-
-## Testfälle für Component Tests
-| TestID | Vorbedingungen | Eingaben | erwartetes Ergebnis | Nachbedingungen |
-|--------|----------------|----------|---------------------|-----------------|
-| 1      |                |          |                     |                 |
-| 2      |                |          |                     |                 |
-| 3      |                |          |                     |                 |
-| 4      |                |          |                     |                 |
-| 5      |                |          |                     |                 |
-| 6      |                |          |                     |                 |
-
+| 1      |   Der Benutzer ist auf der default Route und der JSON-server ist am laufen und verfügbar.           |   Keine Eingaben sind nötig.       |  Der Benutzer kann zwei  Business Trips sehen.                |  Zwei  Business Trips sind in der Trips-Catalog Liste zu sehen.               |
+| 2      |  Die  Business Trips sind einem Monat zugeteilt, welcher auch im Dropdown für den Benutzer auswählbar ist.              |  Monat 'Januar' auswählen.        |  Es wird nur ein  Business Trip angezeigt.                   |  Der  Business Trip ist nur im Monat Januar verfügbar.               |
+| 3      |  Der  Business Tripist ist nicht bereits in der Wishlist.              |   Business Trip mit der ID 0        |   Es wird der  Business Trip mit der ID 0 in der Wishlist angezeigt.                  |  Der Business Trip mit der ID 0 ist in der Wishlist. Es können nicht zwei Business Trips mit der gleichen ID in der Liste sein.               |
+| 4      |   Es ist bereits ein Business Trip der Wishlist hinzugefügt worden.             |  Business Trip mit der ID 0        |  Der bereits hinzugefügte Business Trip wird nicht mehr in der Wishlist angezeigt.                   | Es ist kein Business Trip in der Wishlist zu sehen.                | 
+| 5      | Es sind mindestens zwei Business Trips in der Wishlist.                | Keine Eingaben sind nötig.         |    Alle hinzugefügten Business Trips wurden in der Wishlist gelöscht.                   |   Die Wishlist ist leer.              |
+| 6      |   Es ist bereits ein Busniess Trip hinzugefügt worden.             | Business Trip mit der ID 0         |  Es kann kein Business mit der ID 0 zu der Wishlist hinzugefügt werden                   |  Der Business Trip mit der ID 0 ist nur einmal in der Wishlist verfügbar.               |
 
 # Testprotokoll
 ## E2E Tests 
 | TestID | Testfall | Status (Ergebnis) | Datum | Tester |
 |--------|----------|-------------------|-------|--------|
-| 1      |          |                   |       |        |
-| 2      |          |                   |       |        |
-| 3      |          |                   |       |        |
-| 4      |          |                   |       |        |
-| 5      |          |                   |       |        |
-| 6      |          |                   |       |        |
+| 1      |  Ich als Benutzer kann alle Business Trips sehen        |  passed  :white_check_mark:                 |  12.12.2024     |   @GiulanoGia    |
+| 2      |  Ich als Benutzer kann die Liste mit Business Trips nach Monat filtern        |  passed  :white_check_mark:                 | 12.12.2024      |   @GiulianoGia     |
+| 3      | Ich als Benutzer kann einen Business Trip zu meiner Wishlist hinzufügen.         |  passed  :white_check_mark:                    |  12.12.2024     |  @GiulianoGia      |
+| 4      |  Es ist bereits ein Business Trip der Wishlist hinzugefügt worden.        |  passed  :white_check_mark:                 |  12.12.2024     |  @GiulianoGia      |
+| 5      | Ich als Benutzer kann alle Business Trips aus meiner Wishlist entfernen.         |  passed  :white_check_mark:                 |  12.12.2024     |  @GiulianoGia      |
+| 6      |  Ich als Benutzer kann jeden Business Trip nur einmal in die Wishlist packen.        |  passed  :white_check_mark:                  |  12.12.2024     | @GiulianoGia       |
 
 ## Unit Tests 
 | TestID | Testfall | Status (Ergebnis) | Datum | Tester |
