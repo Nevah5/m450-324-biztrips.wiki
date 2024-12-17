@@ -192,12 +192,11 @@ Bevor wir die URL der App als Environment Variable hinzufügen können, müssen 
 
 ### Environment Variable hinzufügen
 
-**TYPO BEI VARIABLE**:  
-Sollte `REACT_APP_API_URL` sein!!
+![image](https://github.com/user-attachments/assets/040cfb10-faa8-4750-a75a-c47d5fa28eec)
 
-![image](https://github.com/user-attachments/assets/846dd5ef-86c0-451d-907c-2225337647ab)
+Danach muss nochmals ein Build gestartet werden, sodass die Variable auch verwendet wird.
 
-(Schritt 3: Um die Variable anzuwenden, muss man nochmals einen Build starten!)
+![image](https://github.com/user-attachments/assets/3eb74ff7-6718-4e59-807b-dee1cd29f26b)
 
 ## Probleme mit AWS Academy
 
