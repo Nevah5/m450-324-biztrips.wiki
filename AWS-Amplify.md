@@ -182,6 +182,19 @@ backend.addOutput({
 
 Nachdem ein Deployment erfolgreich gerunnt ist, sollte es wie folgt aussehen:
 
+![image](https://github.com/user-attachments/assets/2637255c-3340-419f-a132-13f7e345b5ee)
+
+### Lamdba Funktion URL
+
+Bevor wir die URL der App als Environment Variable hinzufügen können, müssen wir diese erst kopieren.
+
+![image](https://github.com/user-attachments/assets/ca83814f-05fa-4a05-9658-b407942d33fa)
+
+### Environment Variable hinzufügen
+
+![image](https://github.com/user-attachments/assets/846dd5ef-86c0-451d-907c-2225337647ab)
+
+(Schritt 3: Um die Variable anzuwenden, muss man nochmals einen Build starten!)
 
 ## Probleme mit AWS Academy
 
