@@ -192,7 +192,9 @@ Bevor wir die URL der App als Environment Variable hinzufügen können, müssen 
 
 ### Environment Variable hinzufügen
 
-![image](https://github.com/user-attachments/assets/040cfb10-faa8-4750-a75a-c47d5fa28eec)
+![image](https://github.com/user-attachments/assets/3f18d076-a528-4f47-a6d1-34487dc0bad8)
+
+(Url muss ohne '/' enden & ohne '/trips'!)
 
 Danach muss nochmals ein Build gestartet werden, sodass die Variable auch verwendet wird.
 
