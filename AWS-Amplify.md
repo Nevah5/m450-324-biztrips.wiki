@@ -174,6 +174,15 @@ backend.addOutput({
 });
 ```
 
+## Amplify auf AWS einrichten
+
+### Deployment einrichten
+
+![image](https://github.com/user-attachments/assets/626650bc-6ed6-40b5-9984-c43be147a239)
+
+Nachdem ein Deployment erfolgreich gerunnt ist, sollte es wie folgt aussehen:
+
+
 ## Probleme mit AWS Academy
 
 ### Ungenügend Berechtigungen mit der Lab Role
