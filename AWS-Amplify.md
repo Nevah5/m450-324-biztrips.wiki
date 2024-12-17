@@ -192,6 +192,9 @@ Bevor wir die URL der App als Environment Variable hinzufügen können, müssen 
 
 ### Environment Variable hinzufügen
 
+**TYPO BEI VARIABLE**:  
+Sollte `REACT_APP_API_URL` sein!!
+
 ![image](https://github.com/user-attachments/assets/846dd5ef-86c0-451d-907c-2225337647ab)
 
 (Schritt 3: Um die Variable anzuwenden, muss man nochmals einen Build starten!)
