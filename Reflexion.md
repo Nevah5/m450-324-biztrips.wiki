@@ -1,4 +1,14 @@
 # Anthony
+Ich habe mich hauptsächlich mit den Unit Tests befasst. Ich habe zu jeder User Story einen Unit Test erstellt.
+
+## Herausforderungen
+Anfangs hatte ich Probleme mit der Erstellung der Unittests, da es keine Service Klassen mit den Funktionalitäten gibt, sondern diese direkt im Component implementiert wurden. Daher musste ich die Components direkt laden und die Funktionalitäten so testen. Dabei musste ich extrem aufpassen, dass diese Tests abgekapselt von einander bleiben und nicht durch andere Tests oder Funktionalitäten beeinflusst werden. Bei manchen Tests musste ich auf die Daten warten. Dies hat ebenfalls zu Timing Problemen geführt. Doch Giuliano konnte dies auf dem ersten Test erfolgreich implementieren. Danach habe ich seine Lösung für die anderen Tests übernommen.
+
+## Erreichte Ziele
+Ich konnte alle Unittests erfolgreich implementieren. Die Tests laufen unabhängig von einander und fokussieren sich auf eine einzige Funktionalität. Alle Tests sind grün. Ich konnte die Tests erzwingen auf die Asynchronen Calls zu warten, wo nötig.
+
+## Fazit
+Das Test war sehr erfolgreich. Wir konnten in der Gruppe die Aufgaben gut aufteilen. Dank der guten Planung waren wir sehr effizient. Dies führte dazu, dass wir bereits vor Abgabefrist fertig wurden. Ebenfalls konnte ich viel über das Testing Framework Jest lernen. Wir haben uns dies kurz im Unterricht angeschaut, jedoch konnte ich dank diesem Projekt meine Lücken füllen.
 
 # Giuliano
 ## Herausforderungen
